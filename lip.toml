@@ -6,6 +6,7 @@ version = "1.0.0"
 name = "Footfall"
 description = "Layered, surface-aware footstep sounds for players and mobs, with armor, gait and four-legged steps."
 tags = ["audio", "immersive", "client"]
+logo = "https://raw.githubusercontent.com/sh-ayu/Footfall/main/assets/icon.png"
 
 [[variants.""]]
 side = "client"
