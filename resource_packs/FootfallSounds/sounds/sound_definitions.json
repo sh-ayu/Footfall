@@ -1,0 +1,677 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "footfall.step.grass": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/grass/grass1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.dirt": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/sand/sand1",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand2",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand3",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand4",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand5",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand6",
+          "volume": 1.0,
+          "pitch": 0.82,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/mud/mud1",
+          "volume": 0.8,
+          "pitch": 1.15,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.gravel": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/gravel/gravel1",
+          "volume": 1.0,
+          "pitch": 0.88,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/gravel/gravel1",
+          "volume": 1.0,
+          "pitch": 0.96,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/gravel/gravel1",
+          "volume": 1.0,
+          "pitch": 1.04,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/gravel/gravel1",
+          "volume": 1.0,
+          "pitch": 1.12,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.sand": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/sand/sand1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/sand/sand6",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.snow": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/snow/snow1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/snow/snow2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/snow/snow3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/snow/snow4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/snow/snow5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.stone": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/concrete/concrete1",
+          "volume": 1.0,
+          "pitch": 0.94,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete1",
+          "volume": 1.0,
+          "pitch": 1.06,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete2",
+          "volume": 1.0,
+          "pitch": 0.94,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete2",
+          "volume": 1.0,
+          "pitch": 1.06,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete3",
+          "volume": 1.0,
+          "pitch": 0.94,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete3",
+          "volume": 1.0,
+          "pitch": 1.06,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete4",
+          "volume": 1.0,
+          "pitch": 0.94,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete4",
+          "volume": 1.0,
+          "pitch": 1.06,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete5",
+          "volume": 1.0,
+          "pitch": 0.94,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete5",
+          "volume": 1.0,
+          "pitch": 1.06,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.wood": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/wood/wood1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood6",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood7",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/wood/wood8",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.metal": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/concrete/concrete1",
+          "volume": 0.9,
+          "pitch": 1.12,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete2",
+          "volume": 0.9,
+          "pitch": 1.12,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete3",
+          "volume": 0.9,
+          "pitch": 1.12,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete4",
+          "volume": 0.9,
+          "pitch": 1.12,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete5",
+          "volume": 0.9,
+          "pitch": 1.12,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.glass": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/concrete/concrete1",
+          "volume": 0.85,
+          "pitch": 1.3,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete2",
+          "volume": 0.85,
+          "pitch": 1.3,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete3",
+          "volume": 0.85,
+          "pitch": 1.3,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete4",
+          "volume": 0.85,
+          "pitch": 1.3,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/concrete/concrete5",
+          "volume": 0.85,
+          "pitch": 1.3,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.wool": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/carpet/carpet1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/carpet/carpet2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/carpet/carpet3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/carpet/carpet4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/carpet/carpet5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.leaves": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/leaves/leaves1",
+          "volume": 1.0,
+          "pitch": 0.95,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/leaves/leaves1",
+          "volume": 1.0,
+          "pitch": 1.1,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/leaves/leaves2",
+          "volume": 1.0,
+          "pitch": 0.95,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/leaves/leaves2",
+          "volume": 1.0,
+          "pitch": 1.1,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass1",
+          "volume": 0.6,
+          "pitch": 1.2,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass2",
+          "volume": 0.6,
+          "pitch": 1.2,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass3",
+          "volume": 0.6,
+          "pitch": 1.2,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass4",
+          "volume": 0.6,
+          "pitch": 1.2,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/grass/grass5",
+          "volume": 0.6,
+          "pitch": 1.2,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.step.mud": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/mud/mud1",
+          "volume": 1.0,
+          "pitch": 0.85,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/mud/mud1",
+          "volume": 1.0,
+          "pitch": 0.95,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/mud/mud1",
+          "volume": 1.0,
+          "pitch": 1.05,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/soft/soft1",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/soft/soft2",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/soft/soft3",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/soft/soft4",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/soft/soft5",
+          "volume": 0.7,
+          "pitch": 0.8,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.accent.wood": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/plank/plank1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/plank/plank2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/plank/plank3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/plank/plank4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/plank/plank5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.accent.metal": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/metal/metal1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/metal/metal2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/metal/metal3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/metal/metal4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/metal/metal5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    },
+    "footfall.accent.glass": {
+      "category": "neutral",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/footfall/glass/glass1",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/glass/glass2",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/glass/glass3",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/glass/glass4",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        },
+        {
+          "name": "sounds/footfall/glass/glass5",
+          "volume": 1.0,
+          "pitch": 1.0,
+          "is3D": true
+        }
+      ]
+    }
+  }
+}

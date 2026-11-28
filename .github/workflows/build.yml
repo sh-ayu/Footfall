@@ -1,0 +1,35 @@
+name: Build Windows client
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: xmake-io/github-action-setup-xmake@3a1a5dddfc7fa625d9a698738334bf55655a861a # v1
+        with:
+          xmake-version: v3.1.2
+      - name: Compile
+        run: |
+          xmake f -p windows -a x64 -m release -y
+          xmake -y
+      - name: Verify acoustics
+        run: |
+          xmake build acoustics_tests
+          xmake run acoustics_tests
+      - name: Package
+        shell: pwsh
+        run: ./scripts/package.ps1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Footfall-release
+          path: |
+            dist/Footfall-client-windows-x64.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error

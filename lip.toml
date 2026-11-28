@@ -1,0 +1,20 @@
+format = 4
+id = "github.com/sh-ayu/Footfall"
+version = "1.0.0"
+
+[info]
+name = "Footfall"
+description = "Layered, surface-aware footstep sounds for players and mobs, with armor, gait and four-legged steps."
+tags = ["audio", "immersive", "client"]
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.9"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/Footfall-client-windows-x64.zip"]
+place = [{ src = "Footfall/", dest = "mods/Footfall/" }]

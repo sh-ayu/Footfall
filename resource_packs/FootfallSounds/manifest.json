@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Footfall Sounds",
+    "description": "CC0 footstep recordings for the Footfall mod.",
+    "uuid": "4c22dfb5-d442-41c6-9ef4-a7dd78a18a97",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "24a1b580-ff5d-490d-85b7-1d91f0025270",
+      "version": [1, 0, 0]
+    }
+  ]
+}
