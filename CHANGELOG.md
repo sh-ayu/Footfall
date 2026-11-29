@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1] - 2026-11-29
+
+### Fixed
+
+- Removed the `FootfallSounds` resource pack hook when the mod is unloaded. The hook was installed at load but never removed.
+
 ## [1.0.0] - 2026-11-28
 
 First public release.
