@@ -631,6 +631,12 @@ public:
         return true;
     }
 
+    // The pack hook is installed at load, so it is removed at unload rather than on disable.
+    bool unload() {
+        uninstallSoundPack();
+        return true;
+    }
+
 private:
     ll::event::ListenerPtr tickListener;
 };
